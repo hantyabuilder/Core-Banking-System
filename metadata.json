@@ -1,0 +1,6 @@
+{
+  "name": "Vault Core Sandbox",
+  "description": "Next-generation Core Banking Engine simulation inspired by Thought Machine's Vault Core. Features real-time double-entry ledger, multi-address accounts, customizable Smart Contract financial products, and dynamic time-travel simulation with daily/monthly schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
